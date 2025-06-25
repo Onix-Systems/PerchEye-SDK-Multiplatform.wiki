@@ -86,8 +86,8 @@ PerchEye is a cross-platform face recognition SDK that provides fast and accurat
 
 Choose your platform to get started:
 
-- **[[Android Integration](https://claude.ai/chat/Android-Integration)](Android-Integration)** - Setup and integration guide for Android apps
-- **[[iOS Integration](https://claude.ai/chat/iOS-Integration)](iOS-Integration)** - Setup and integration guide for iOS apps
+- **[[Android Integration](https://github.com/Onix-Systems/PerchEye-SDK-Multiplatform/wiki/Android-Integration)](Android-Integration)** - Setup and integration guide for Android apps
+- **[[iOS Integration](https://github.com/Onix-Systems/PerchEye-SDK-Multiplatform/wiki/iOS-Integration)](iOS-Integration)** - Setup and integration guide for iOS apps
 
 ## Basic Workflow
 
