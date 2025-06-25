@@ -24,8 +24,8 @@ React Native | ✅ | 0.60+
 <h2>Quick Start</h2>
 <p>Choose your platform to get started:</p>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Android-Integration">Android Integration</a></strong> - Setup and integration guide for Android apps</li>
-<li><strong><a href="https://claude.ai/chat/iOS-Integration">iOS Integration</a></strong> - Setup and integration guide for iOS apps</li>
+<li><strong><a href="https://github.com/Onix-Systems/PerchEye-SDK-Multiplatform/wiki/Android-Integration">Android Integration</a></strong> - Setup and integration guide for Android apps</li>
+<li><strong><a href="https://github.com/Onix-Systems/PerchEye-SDK-Multiplatform/wiki/iOS-Integration">iOS Integration</a></strong> - Setup and integration guide for iOS apps</li>
 </ul>
 <h2>Basic Workflow</h2>
 <ol>
