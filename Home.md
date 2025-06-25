@@ -110,7 +110,7 @@ Image → Face Detection → Enrollment/Verification → Result
 
 - [[GitHub Repository](https://github.com/Onix-Systems/PerchEye-SDK-Multiplatform)](https://github.com/Onix-Systems/PerchEye-SDK-Multiplatform)
 - [[Documentation](https://onix-systems.github.io/PerchEye-SDK-Multiplatform/)](https://onix-systems.github.io/PerchEye-SDK-Multiplatform/)
-- [[Download SDK](https://github.com/Onix-Systems/PerchEye-SDK-Multiplatform)](https://github.com/Onix-Systems/PerchEye-SDK-Multiplatform)
+- [[Download SDK](https://github.com/Onix-Systems/PerchEye-SDK-Multiplatform/releases)](https://github.com/Onix-Systems/PerchEye-SDK-Multiplatform)
 
 ## Getting Help
 
